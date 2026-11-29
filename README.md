@@ -24,6 +24,7 @@ Solved: 33 (Easy: 19, Medium: 14, Hard: 0)
 | 209 | [Minimum Size Subarray Sum](209-minimum-size-subarray-sum/) | Medium | 2026-11-29 |
 | 283 | [Move Zeroes](283-move-zeroes/) | Easy | 2026-11-29 |
 | 31 | [Next Permutation](31-next-permutation/) | Medium | 2026-11-29 |
+| 238 | [Product of Array Except Self](238-product-of-array-except-self/) | Medium | 2026-11-29 |
 | 303 | [Range Sum Query - Immutable](303-range-sum-query-immutable/) | Easy | 2026-11-29 |
 | 26 | [Remove Duplicates from Sorted Array](26-remove-duplicates-from-sorted-array/) | Easy | 2026-11-29 |
 | 27 | [Remove Element](27-remove-element/) | Easy | 2026-11-29 |
@@ -37,5 +38,4 @@ Solved: 33 (Easy: 19, Medium: 14, Hard: 0)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-11-29 |
 | 167 | [Two Sum II - Input Array Is Sorted](167-two-sum-ii-input-array-is-sorted/) | Medium | 2026-11-29 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-11-29 |
-| 238 | [Product of Array Except Self](238-product-of-array-except-self/) | Medium | 2026-11-29 |
 <!-- LEETHUB:TABLE:END -->
