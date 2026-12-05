@@ -1,35 +1,40 @@
-// 65 ms | 119.3 MB
+// 3 ms | 84.6 MB
+// class Solution {
+//     public int firstMissingPositive(int[] nums) {
+//         int copy[]= Arrays.stream(nums).filter(n -> n > 0).distinct().sorted().toArray();
+//         int k=1;
+//             for(int i=0;i<copy.length;i++){
+//                 if(copy[i]==k)
+//                 k++;
+//                 else
+//                 break;
+//             }
+//             return k;
+// }
+// }
+
+
 class Solution {
     public int firstMissingPositive(int[] nums) {
-        int noone=0;
-        for(int i=0;i<nums.length;i++){
-        if(nums[i]>0){
-            if(nums[i]>1)
-            noone++;
-        }}
-        if(noone==nums.length)
-        return 1;
-        // else{
-        // int min=nums[0];
-        // for(int i=0;i<nums.length;i++){
-        //     if(nums[i]>0){
-        //         if(nums[i]<min)
-        //         min=nums[i];
-        //     }
-        // }
+        int n = nums.length;
 
+        for (int i = 0; i < n; i++) {
+            while (nums[i] > 0 && nums[i] <= n &&
+                   nums[nums[i] - 1] != nums[i]) {
 
-        // return min;
-        // }
+                int correct = nums[i] - 1;
 
-        int copy[]= Arrays.stream(nums).filter(n -> n > 0).distinct().sorted().toArray();
-        int k=1;
-            for(int i=0;i<copy.length;i++){
-                if(copy[i]==k)
-                k++;
-                else
-                break;
+                int temp = nums[i];
+                nums[i] = nums[correct];
+                nums[correct] = temp;
             }
-            return k;
-}
+        }
+
+        for (int i = 0; i < n; i++) {
+            if (nums[i] != i + 1)
+                return i + 1;
+        }
+
+        return n + 1;
+    }
 }
