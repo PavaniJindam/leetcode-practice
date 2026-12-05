@@ -12,6 +12,7 @@ Solved: 34 (Easy: 19, Medium: 14, Hard: 1)
 | 34 | [Find First and Last Position of Element in Sorted Array](34-find-first-and-last-position-of-element-in-sorted-array/) | Medium | 2026-12-05 |
 | 1295 | [Find Numbers with Even Number of Digits](1295-find-numbers-with-even-number-of-digits/) | Easy | 2026-12-05 |
 | 724 | [Find Pivot Index](724-find-pivot-index/) | Easy | 2026-12-05 |
+| 41 | [First Missing Positive](41-first-missing-positive/) | Hard | 2026-12-05 |
 | 349 | [Intersection of Two Arrays](349-intersection-of-two-arrays/) | Easy | 2026-12-05 |
 | 179 | [Largest Number](179-largest-number/) | Medium | 2026-12-05 |
 | 3 | [Longest Substring Without Repeating Characters](3-longest-substring-without-repeating-characters/) | Medium | 2026-12-05 |
@@ -38,5 +39,4 @@ Solved: 34 (Easy: 19, Medium: 14, Hard: 1)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-05 |
 | 167 | [Two Sum II - Input Array Is Sorted](167-two-sum-ii-input-array-is-sorted/) | Medium | 2026-12-05 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-12-05 |
-| 41 | [First Missing Positive](41-first-missing-positive/) | Hard | 2026-12-05 |
 <!-- LEETHUB:TABLE:END -->
