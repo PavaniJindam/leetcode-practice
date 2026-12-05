@@ -1,4 +1,4 @@
-// 69 ms | 119 MB
+// 65 ms | 119.3 MB
 class Solution {
     public int firstMissingPositive(int[] nums) {
         int noone=0;
@@ -23,12 +23,6 @@ class Solution {
         // }
 
         int copy[]= Arrays.stream(nums).filter(n -> n > 0).distinct().sorted().toArray();
-        for(int i=0;i<copy.length;i++){
-            if(copy[i]<0)
-            copy[i]=0;
-            else
-            break;
-        }
         int k=1;
             for(int i=0;i<copy.length;i++){
                 if(copy[i]==k)
