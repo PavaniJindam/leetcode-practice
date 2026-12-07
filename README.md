@@ -6,6 +6,7 @@ Solved: 35 (Easy: 20, Medium: 14, Hard: 1)
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
 | 15 | [3Sum](15-3sum/) | Medium | 2026-12-07 |
+| 704 | [Binary Search](704-binary-search/) | Easy | 2026-12-07 |
 | 1920 | [Build Array from Permutation](1920-build-array-from-permutation/) | Easy | 2026-12-07 |
 | 1929 | [Concatenation of Array](1929-concatenation-of-array/) | Easy | 2026-12-07 |
 | 217 | [Contains Duplicate](217-contains-duplicate/) | Easy | 2026-12-07 |
@@ -39,5 +40,4 @@ Solved: 35 (Easy: 20, Medium: 14, Hard: 1)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-07 |
 | 167 | [Two Sum II - Input Array Is Sorted](167-two-sum-ii-input-array-is-sorted/) | Medium | 2026-12-07 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-12-07 |
-| 704 | [Binary Search](704-binary-search/) | Easy | 2026-12-07 |
 <!-- LEETHUB:TABLE:END -->
