@@ -1,4 +1,4 @@
-// 0 ms | 47.8 MB
+// 0 ms | 48 MB
 class Solution {
     public int searching(int [] nums, int left, int right,int target){
         //int mid=(left+right)/2;
