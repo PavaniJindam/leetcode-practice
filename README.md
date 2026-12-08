@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 35 (Easy: 20, Medium: 14, Hard: 1)
+Solved: 36 (Easy: 20, Medium: 15, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -40,4 +40,5 @@ Solved: 35 (Easy: 20, Medium: 14, Hard: 1)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-08 |
 | 167 | [Two Sum II - Input Array Is Sorted](167-two-sum-ii-input-array-is-sorted/) | Medium | 2026-12-08 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-12-08 |
+| 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array/) | Medium | 2026-12-08 |
 <!-- LEETHUB:TABLE:END -->
