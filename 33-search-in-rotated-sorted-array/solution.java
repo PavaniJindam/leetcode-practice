@@ -1,4 +1,4 @@
-// 0 ms | 43.6 MB
+// 0 ms | 43.2 MB
 class Solution {
 
 public int searching(int[] nums,int left,int right, int target) {
@@ -22,17 +22,10 @@ public int searching(int[] nums,int left,int right, int target) {
         else
         return searching(nums,left,mid-1,target);
         }
-        
-        //else if(nums[left]>nums[mid] && mid!=right)
         }
-       
         }  
-
-
-
     public int search(int[] nums, int target) {
         int left=0,right=nums.length-1;
         return searching(nums,left,right,target);
-        //return -1;
     }
 }
