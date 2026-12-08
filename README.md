@@ -33,6 +33,7 @@ Solved: 36 (Easy: 20, Medium: 15, Hard: 1)
 | 1672 | [Richest Customer Wealth](1672-richest-customer-wealth/) | Easy | 2026-12-08 |
 | 189 | [Rotate Array](189-rotate-array/) | Medium | 2026-12-08 |
 | 1480 | [Running Sum of 1d Array](1480-running-sum-of-1d-array/) | Easy | 2026-12-08 |
+| 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array/) | Medium | 2026-12-08 |
 | 35 | [Search Insert Position](35-search-insert-position/) | Easy | 2026-12-08 |
 | 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-12-08 |
 | 977 | [Squares of a Sorted Array](977-squares-of-a-sorted-array/) | Easy | 2026-12-08 |
@@ -40,5 +41,4 @@ Solved: 36 (Easy: 20, Medium: 15, Hard: 1)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-08 |
 | 167 | [Two Sum II - Input Array Is Sorted](167-two-sum-ii-input-array-is-sorted/) | Medium | 2026-12-08 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-12-08 |
-| 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array/) | Medium | 2026-12-08 |
 <!-- LEETHUB:TABLE:END -->
