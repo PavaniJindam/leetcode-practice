@@ -11,6 +11,7 @@ Solved: 37 (Easy: 20, Medium: 16, Hard: 1)
 | 1929 | [Concatenation of Array](1929-concatenation-of-array/) | Easy | 2026-12-09 |
 | 217 | [Contains Duplicate](217-contains-duplicate/) | Easy | 2026-12-09 |
 | 34 | [Find First and Last Position of Element in Sorted Array](34-find-first-and-last-position-of-element-in-sorted-array/) | Medium | 2026-12-09 |
+| 153 | [Find Minimum in Rotated Sorted Array](153-find-minimum-in-rotated-sorted-array/) | Medium | 2026-12-09 |
 | 1295 | [Find Numbers with Even Number of Digits](1295-find-numbers-with-even-number-of-digits/) | Easy | 2026-12-09 |
 | 724 | [Find Pivot Index](724-find-pivot-index/) | Easy | 2026-12-09 |
 | 41 | [First Missing Positive](41-first-missing-positive/) | Hard | 2026-12-09 |
@@ -41,5 +42,4 @@ Solved: 37 (Easy: 20, Medium: 16, Hard: 1)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-09 |
 | 167 | [Two Sum II - Input Array Is Sorted](167-two-sum-ii-input-array-is-sorted/) | Medium | 2026-12-09 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-12-09 |
-| 153 | [Find Minimum in Rotated Sorted Array](153-find-minimum-in-rotated-sorted-array/) | Medium | 2026-12-09 |
 <!-- LEETHUB:TABLE:END -->
