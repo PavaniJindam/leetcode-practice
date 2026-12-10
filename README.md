@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 39 (Easy: 20, Medium: 18, Hard: 1)
+Solved: 40 (Easy: 21, Medium: 18, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -13,6 +13,7 @@ Solved: 39 (Easy: 20, Medium: 18, Hard: 1)
 | 34 | [Find First and Last Position of Element in Sorted Array](34-find-first-and-last-position-of-element-in-sorted-array/) | Medium | 2026-12-10 |
 | 153 | [Find Minimum in Rotated Sorted Array](153-find-minimum-in-rotated-sorted-array/) | Medium | 2026-12-10 |
 | 1295 | [Find Numbers with Even Number of Digits](1295-find-numbers-with-even-number-of-digits/) | Easy | 2026-12-10 |
+| 162 | [Find Peak Element](162-find-peak-element/) | Medium | 2026-12-10 |
 | 724 | [Find Pivot Index](724-find-pivot-index/) | Easy | 2026-12-10 |
 | 41 | [First Missing Positive](41-first-missing-positive/) | Hard | 2026-12-10 |
 | 349 | [Intersection of Two Arrays](349-intersection-of-two-arrays/) | Easy | 2026-12-10 |
@@ -43,5 +44,5 @@ Solved: 39 (Easy: 20, Medium: 18, Hard: 1)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-10 |
 | 167 | [Two Sum II - Input Array Is Sorted](167-two-sum-ii-input-array-is-sorted/) | Medium | 2026-12-10 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-12-10 |
-| 162 | [Find Peak Element](162-find-peak-element/) | Medium | 2026-12-10 |
+| 121 | [Best Time to Buy and Sell Stock](121-best-time-to-buy-and-sell-stock/) | Easy | 2026-12-10 |
 <!-- LEETHUB:TABLE:END -->
