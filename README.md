@@ -27,6 +27,7 @@ Solved: 38 (Easy: 20, Medium: 17, Hard: 1)
 | 209 | [Minimum Size Subarray Sum](209-minimum-size-subarray-sum/) | Medium | 2026-12-10 |
 | 283 | [Move Zeroes](283-move-zeroes/) | Easy | 2026-12-10 |
 | 31 | [Next Permutation](31-next-permutation/) | Medium | 2026-12-10 |
+| 852 | [Peak Index in a Mountain Array](852-peak-index-in-a-mountain-array/) | Medium | 2026-12-10 |
 | 238 | [Product of Array Except Self](238-product-of-array-except-self/) | Medium | 2026-12-10 |
 | 303 | [Range Sum Query - Immutable](303-range-sum-query-immutable/) | Easy | 2026-12-10 |
 | 26 | [Remove Duplicates from Sorted Array](26-remove-duplicates-from-sorted-array/) | Easy | 2026-12-10 |
@@ -42,5 +43,4 @@ Solved: 38 (Easy: 20, Medium: 17, Hard: 1)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-10 |
 | 167 | [Two Sum II - Input Array Is Sorted](167-two-sum-ii-input-array-is-sorted/) | Medium | 2026-12-10 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-12-10 |
-| 852 | [Peak Index in a Mountain Array](852-peak-index-in-a-mountain-array/) | Medium | 2026-12-10 |
 <!-- LEETHUB:TABLE:END -->
