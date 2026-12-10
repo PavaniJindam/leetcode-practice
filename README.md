@@ -6,6 +6,7 @@ Solved: 40 (Easy: 21, Medium: 18, Hard: 1)
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
 | 15 | [3Sum](15-3sum/) | Medium | 2026-12-10 |
+| 121 | [Best Time to Buy and Sell Stock](121-best-time-to-buy-and-sell-stock/) | Easy | 2026-12-10 |
 | 704 | [Binary Search](704-binary-search/) | Easy | 2026-12-10 |
 | 1920 | [Build Array from Permutation](1920-build-array-from-permutation/) | Easy | 2026-12-10 |
 | 1929 | [Concatenation of Array](1929-concatenation-of-array/) | Easy | 2026-12-10 |
@@ -44,5 +45,4 @@ Solved: 40 (Easy: 21, Medium: 18, Hard: 1)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-10 |
 | 167 | [Two Sum II - Input Array Is Sorted](167-two-sum-ii-input-array-is-sorted/) | Medium | 2026-12-10 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-12-10 |
-| 121 | [Best Time to Buy and Sell Stock](121-best-time-to-buy-and-sell-stock/) | Easy | 2026-12-10 |
 <!-- LEETHUB:TABLE:END -->
