@@ -43,8 +43,8 @@ Solved: 42 (Easy: 22, Medium: 19, Hard: 1)
 | 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-12-11 |
 | 977 | [Squares of a Sorted Array](977-squares-of-a-sorted-array/) | Easy | 2026-12-11 |
 | 560 | [Subarray Sum Equals K](560-subarray-sum-equals-k/) | Medium | 2026-12-11 |
+| 709 | [To Lower Case](709-to-lower-case/) | Easy | 2026-12-11 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-11 |
 | 167 | [Two Sum II - Input Array Is Sorted](167-two-sum-ii-input-array-is-sorted/) | Medium | 2026-12-11 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-12-11 |
-| 709 | [To Lower Case](709-to-lower-case/) | Easy | 2026-12-11 |
 <!-- LEETHUB:TABLE:END -->
