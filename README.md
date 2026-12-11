@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 41 (Easy: 21, Medium: 19, Hard: 1)
+Solved: 42 (Easy: 22, Medium: 19, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -25,6 +25,7 @@ Solved: 41 (Easy: 21, Medium: 19, Hard: 1)
 | 643 | [Maximum Average Subarray I](643-maximum-average-subarray-i/) | Easy | 2026-12-11 |
 | 53 | [Maximum Subarray](53-maximum-subarray/) | Medium | 2026-12-11 |
 | 918 | [Maximum Sum Circular Subarray](918-maximum-sum-circular-subarray/) | Medium | 2026-12-11 |
+| 56 | [Merge Intervals](56-merge-intervals/) | Medium | 2026-12-11 |
 | 88 | [Merge Sorted Array](88-merge-sorted-array/) | Easy | 2026-12-11 |
 | 209 | [Minimum Size Subarray Sum](209-minimum-size-subarray-sum/) | Medium | 2026-12-11 |
 | 283 | [Move Zeroes](283-move-zeroes/) | Easy | 2026-12-11 |
@@ -45,5 +46,5 @@ Solved: 41 (Easy: 21, Medium: 19, Hard: 1)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-11 |
 | 167 | [Two Sum II - Input Array Is Sorted](167-two-sum-ii-input-array-is-sorted/) | Medium | 2026-12-11 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-12-11 |
-| 56 | [Merge Intervals](56-merge-intervals/) | Medium | 2026-12-11 |
+| 709 | [To Lower Case](709-to-lower-case/) | Easy | 2026-12-11 |
 <!-- LEETHUB:TABLE:END -->
