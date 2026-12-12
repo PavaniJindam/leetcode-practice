@@ -16,7 +16,5 @@ class Solution {
             arr[j][i]=matrix[i][j];}
         }
         return arr;
-        }
-        
-    
+    }    
 }
