@@ -1,50 +1,51 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 42 (Easy: 22, Medium: 19, Hard: 1)
+Solved: 43 (Easy: 23, Medium: 19, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
-| 15 | [3Sum](15-3sum/) | Medium | 2026-12-11 |
-| 121 | [Best Time to Buy and Sell Stock](121-best-time-to-buy-and-sell-stock/) | Easy | 2026-12-11 |
-| 704 | [Binary Search](704-binary-search/) | Easy | 2026-12-11 |
-| 1920 | [Build Array from Permutation](1920-build-array-from-permutation/) | Easy | 2026-12-11 |
-| 1929 | [Concatenation of Array](1929-concatenation-of-array/) | Easy | 2026-12-11 |
-| 217 | [Contains Duplicate](217-contains-duplicate/) | Easy | 2026-12-11 |
-| 34 | [Find First and Last Position of Element in Sorted Array](34-find-first-and-last-position-of-element-in-sorted-array/) | Medium | 2026-12-11 |
-| 153 | [Find Minimum in Rotated Sorted Array](153-find-minimum-in-rotated-sorted-array/) | Medium | 2026-12-11 |
-| 1295 | [Find Numbers with Even Number of Digits](1295-find-numbers-with-even-number-of-digits/) | Easy | 2026-12-11 |
-| 162 | [Find Peak Element](162-find-peak-element/) | Medium | 2026-12-11 |
-| 724 | [Find Pivot Index](724-find-pivot-index/) | Easy | 2026-12-11 |
-| 41 | [First Missing Positive](41-first-missing-positive/) | Hard | 2026-12-11 |
-| 349 | [Intersection of Two Arrays](349-intersection-of-two-arrays/) | Easy | 2026-12-11 |
-| 179 | [Largest Number](179-largest-number/) | Medium | 2026-12-11 |
-| 3 | [Longest Substring Without Repeating Characters](3-longest-substring-without-repeating-characters/) | Medium | 2026-12-11 |
-| 169 | [Majority Element](169-majority-element/) | Easy | 2026-12-11 |
-| 1004 | [Max Consecutive Ones III](1004-max-consecutive-ones-iii/) | Medium | 2026-12-11 |
-| 643 | [Maximum Average Subarray I](643-maximum-average-subarray-i/) | Easy | 2026-12-11 |
-| 53 | [Maximum Subarray](53-maximum-subarray/) | Medium | 2026-12-11 |
-| 918 | [Maximum Sum Circular Subarray](918-maximum-sum-circular-subarray/) | Medium | 2026-12-11 |
-| 56 | [Merge Intervals](56-merge-intervals/) | Medium | 2026-12-11 |
-| 88 | [Merge Sorted Array](88-merge-sorted-array/) | Easy | 2026-12-11 |
-| 209 | [Minimum Size Subarray Sum](209-minimum-size-subarray-sum/) | Medium | 2026-12-11 |
-| 283 | [Move Zeroes](283-move-zeroes/) | Easy | 2026-12-11 |
-| 31 | [Next Permutation](31-next-permutation/) | Medium | 2026-12-11 |
-| 852 | [Peak Index in a Mountain Array](852-peak-index-in-a-mountain-array/) | Medium | 2026-12-11 |
-| 238 | [Product of Array Except Self](238-product-of-array-except-self/) | Medium | 2026-12-11 |
-| 303 | [Range Sum Query - Immutable](303-range-sum-query-immutable/) | Easy | 2026-12-11 |
-| 26 | [Remove Duplicates from Sorted Array](26-remove-duplicates-from-sorted-array/) | Easy | 2026-12-11 |
-| 27 | [Remove Element](27-remove-element/) | Easy | 2026-12-11 |
-| 1672 | [Richest Customer Wealth](1672-richest-customer-wealth/) | Easy | 2026-12-11 |
-| 189 | [Rotate Array](189-rotate-array/) | Medium | 2026-12-11 |
-| 1480 | [Running Sum of 1d Array](1480-running-sum-of-1d-array/) | Easy | 2026-12-11 |
-| 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array/) | Medium | 2026-12-11 |
-| 35 | [Search Insert Position](35-search-insert-position/) | Easy | 2026-12-11 |
-| 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-12-11 |
-| 977 | [Squares of a Sorted Array](977-squares-of-a-sorted-array/) | Easy | 2026-12-11 |
-| 560 | [Subarray Sum Equals K](560-subarray-sum-equals-k/) | Medium | 2026-12-11 |
-| 709 | [To Lower Case](709-to-lower-case/) | Easy | 2026-12-11 |
-| 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-11 |
-| 167 | [Two Sum II - Input Array Is Sorted](167-two-sum-ii-input-array-is-sorted/) | Medium | 2026-12-11 |
-| 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-12-11 |
+| 15 | [3Sum](15-3sum/) | Medium | 2026-12-12 |
+| 121 | [Best Time to Buy and Sell Stock](121-best-time-to-buy-and-sell-stock/) | Easy | 2026-12-12 |
+| 704 | [Binary Search](704-binary-search/) | Easy | 2026-12-12 |
+| 1920 | [Build Array from Permutation](1920-build-array-from-permutation/) | Easy | 2026-12-12 |
+| 1929 | [Concatenation of Array](1929-concatenation-of-array/) | Easy | 2026-12-12 |
+| 217 | [Contains Duplicate](217-contains-duplicate/) | Easy | 2026-12-12 |
+| 34 | [Find First and Last Position of Element in Sorted Array](34-find-first-and-last-position-of-element-in-sorted-array/) | Medium | 2026-12-12 |
+| 153 | [Find Minimum in Rotated Sorted Array](153-find-minimum-in-rotated-sorted-array/) | Medium | 2026-12-12 |
+| 1295 | [Find Numbers with Even Number of Digits](1295-find-numbers-with-even-number-of-digits/) | Easy | 2026-12-12 |
+| 162 | [Find Peak Element](162-find-peak-element/) | Medium | 2026-12-12 |
+| 724 | [Find Pivot Index](724-find-pivot-index/) | Easy | 2026-12-12 |
+| 41 | [First Missing Positive](41-first-missing-positive/) | Hard | 2026-12-12 |
+| 349 | [Intersection of Two Arrays](349-intersection-of-two-arrays/) | Easy | 2026-12-12 |
+| 179 | [Largest Number](179-largest-number/) | Medium | 2026-12-12 |
+| 3 | [Longest Substring Without Repeating Characters](3-longest-substring-without-repeating-characters/) | Medium | 2026-12-12 |
+| 169 | [Majority Element](169-majority-element/) | Easy | 2026-12-12 |
+| 1004 | [Max Consecutive Ones III](1004-max-consecutive-ones-iii/) | Medium | 2026-12-12 |
+| 643 | [Maximum Average Subarray I](643-maximum-average-subarray-i/) | Easy | 2026-12-12 |
+| 53 | [Maximum Subarray](53-maximum-subarray/) | Medium | 2026-12-12 |
+| 918 | [Maximum Sum Circular Subarray](918-maximum-sum-circular-subarray/) | Medium | 2026-12-12 |
+| 56 | [Merge Intervals](56-merge-intervals/) | Medium | 2026-12-12 |
+| 88 | [Merge Sorted Array](88-merge-sorted-array/) | Easy | 2026-12-12 |
+| 209 | [Minimum Size Subarray Sum](209-minimum-size-subarray-sum/) | Medium | 2026-12-12 |
+| 283 | [Move Zeroes](283-move-zeroes/) | Easy | 2026-12-12 |
+| 31 | [Next Permutation](31-next-permutation/) | Medium | 2026-12-12 |
+| 852 | [Peak Index in a Mountain Array](852-peak-index-in-a-mountain-array/) | Medium | 2026-12-12 |
+| 238 | [Product of Array Except Self](238-product-of-array-except-self/) | Medium | 2026-12-12 |
+| 303 | [Range Sum Query - Immutable](303-range-sum-query-immutable/) | Easy | 2026-12-12 |
+| 26 | [Remove Duplicates from Sorted Array](26-remove-duplicates-from-sorted-array/) | Easy | 2026-12-12 |
+| 27 | [Remove Element](27-remove-element/) | Easy | 2026-12-12 |
+| 1672 | [Richest Customer Wealth](1672-richest-customer-wealth/) | Easy | 2026-12-12 |
+| 189 | [Rotate Array](189-rotate-array/) | Medium | 2026-12-12 |
+| 1480 | [Running Sum of 1d Array](1480-running-sum-of-1d-array/) | Easy | 2026-12-12 |
+| 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array/) | Medium | 2026-12-12 |
+| 35 | [Search Insert Position](35-search-insert-position/) | Easy | 2026-12-12 |
+| 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-12-12 |
+| 977 | [Squares of a Sorted Array](977-squares-of-a-sorted-array/) | Easy | 2026-12-12 |
+| 560 | [Subarray Sum Equals K](560-subarray-sum-equals-k/) | Medium | 2026-12-12 |
+| 709 | [To Lower Case](709-to-lower-case/) | Easy | 2026-12-12 |
+| 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-12 |
+| 167 | [Two Sum II - Input Array Is Sorted](167-two-sum-ii-input-array-is-sorted/) | Medium | 2026-12-12 |
+| 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-12-12 |
+| 175 | [Combine Two Tables](175-combine-two-tables/) | Easy | 2026-12-12 |
 <!-- LEETHUB:TABLE:END -->
