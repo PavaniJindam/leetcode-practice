@@ -45,8 +45,8 @@ Solved: 44 (Easy: 24, Medium: 19, Hard: 1)
 | 977 | [Squares of a Sorted Array](977-squares-of-a-sorted-array/) | Easy | 2026-12-12 |
 | 560 | [Subarray Sum Equals K](560-subarray-sum-equals-k/) | Medium | 2026-12-12 |
 | 709 | [To Lower Case](709-to-lower-case/) | Easy | 2026-12-12 |
+| 867 | [Transpose Matrix](867-transpose-matrix/) | Easy | 2026-12-12 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-12 |
 | 167 | [Two Sum II - Input Array Is Sorted](167-two-sum-ii-input-array-is-sorted/) | Medium | 2026-12-12 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-12-12 |
-| 867 | [Transpose Matrix](867-transpose-matrix/) | Easy | 2026-12-12 |
 <!-- LEETHUB:TABLE:END -->
