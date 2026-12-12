@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 43 (Easy: 23, Medium: 19, Hard: 1)
+Solved: 44 (Easy: 24, Medium: 19, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -9,6 +9,7 @@ Solved: 43 (Easy: 23, Medium: 19, Hard: 1)
 | 121 | [Best Time to Buy and Sell Stock](121-best-time-to-buy-and-sell-stock/) | Easy | 2026-12-12 |
 | 704 | [Binary Search](704-binary-search/) | Easy | 2026-12-12 |
 | 1920 | [Build Array from Permutation](1920-build-array-from-permutation/) | Easy | 2026-12-12 |
+| 175 | [Combine Two Tables](175-combine-two-tables/) | Easy | 2026-12-12 |
 | 1929 | [Concatenation of Array](1929-concatenation-of-array/) | Easy | 2026-12-12 |
 | 217 | [Contains Duplicate](217-contains-duplicate/) | Easy | 2026-12-12 |
 | 34 | [Find First and Last Position of Element in Sorted Array](34-find-first-and-last-position-of-element-in-sorted-array/) | Medium | 2026-12-12 |
@@ -47,5 +48,5 @@ Solved: 43 (Easy: 23, Medium: 19, Hard: 1)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-12 |
 | 167 | [Two Sum II - Input Array Is Sorted](167-two-sum-ii-input-array-is-sorted/) | Medium | 2026-12-12 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-12-12 |
-| 175 | [Combine Two Tables](175-combine-two-tables/) | Easy | 2026-12-12 |
+| 867 | [Transpose Matrix](867-transpose-matrix/) | Easy | 2026-12-12 |
 <!-- LEETHUB:TABLE:END -->
