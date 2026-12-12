@@ -6,11 +6,14 @@ class Solution {
         for(int i=0;i<matrix.length;i++){
             for(int j=0;j<matrix[0].length;j++){
                 //if(m<matrix[0].length && n<matrix.length){
-            arr[j][i]=matrix[i][j];
-            //n++;}
+            arr[n][m]=matrix[i][j];
+            n++;}
+            n=0;
+        m++;
         }
-        //m++;
-        }
+        
         return arr;
-    }
+        }
+        
+    
 }
