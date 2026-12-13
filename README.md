@@ -12,6 +12,7 @@ Solved: 45 (Easy: 25, Medium: 19, Hard: 1)
 | 175 | [Combine Two Tables](175-combine-two-tables/) | Easy | 2026-12-13 |
 | 1929 | [Concatenation of Array](1929-concatenation-of-array/) | Easy | 2026-12-13 |
 | 217 | [Contains Duplicate](217-contains-duplicate/) | Easy | 2026-12-13 |
+| 577 | [Employee Bonus](577-employee-bonus/) | Easy | 2026-12-13 |
 | 34 | [Find First and Last Position of Element in Sorted Array](34-find-first-and-last-position-of-element-in-sorted-array/) | Medium | 2026-12-13 |
 | 153 | [Find Minimum in Rotated Sorted Array](153-find-minimum-in-rotated-sorted-array/) | Medium | 2026-12-13 |
 | 1295 | [Find Numbers with Even Number of Digits](1295-find-numbers-with-even-number-of-digits/) | Easy | 2026-12-13 |
@@ -49,5 +50,4 @@ Solved: 45 (Easy: 25, Medium: 19, Hard: 1)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-13 |
 | 167 | [Two Sum II - Input Array Is Sorted](167-two-sum-ii-input-array-is-sorted/) | Medium | 2026-12-13 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-12-13 |
-| 577 | [Employee Bonus](577-employee-bonus/) | Easy | 2026-12-13 |
 <!-- LEETHUB:TABLE:END -->
