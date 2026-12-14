@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 47 (Easy: 25, Medium: 21, Hard: 1)
+Solved: 48 (Easy: 26, Medium: 21, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -44,6 +44,7 @@ Solved: 47 (Easy: 25, Medium: 21, Hard: 1)
 | 35 | [Search Insert Position](35-search-insert-position/) | Easy | 2026-12-14 |
 | 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-12-14 |
 | 54 | [Spiral Matrix](54-spiral-matrix/) | Medium | 2026-12-14 |
+| 59 | [Spiral Matrix II](59-spiral-matrix-ii/) | Medium | 2026-12-14 |
 | 977 | [Squares of a Sorted Array](977-squares-of-a-sorted-array/) | Easy | 2026-12-14 |
 | 560 | [Subarray Sum Equals K](560-subarray-sum-equals-k/) | Medium | 2026-12-14 |
 | 709 | [To Lower Case](709-to-lower-case/) | Easy | 2026-12-14 |
@@ -51,5 +52,5 @@ Solved: 47 (Easy: 25, Medium: 21, Hard: 1)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-14 |
 | 167 | [Two Sum II - Input Array Is Sorted](167-two-sum-ii-input-array-is-sorted/) | Medium | 2026-12-14 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-12-14 |
-| 59 | [Spiral Matrix II](59-spiral-matrix-ii/) | Medium | 2026-12-14 |
+| 619 | [Biggest Single Number](619-biggest-single-number/) | Easy | 2026-12-14 |
 <!-- LEETHUB:TABLE:END -->
