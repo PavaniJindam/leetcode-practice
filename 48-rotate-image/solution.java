@@ -1,4 +1,4 @@
-// 0 ms | 43.5 MB
+// 0 ms | 43.1 MB
 class Solution {
     public void rotate(int[][] matrix) {
         int n=matrix.length;
@@ -14,7 +14,7 @@ class Solution {
                 matrix[a][b]=arr[i][left];
                 b++;
             }
-            top++;
+            //top++;
             a++;
             left++;
         }
