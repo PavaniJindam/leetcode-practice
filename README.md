@@ -40,6 +40,7 @@ Solved: 49 (Easy: 26, Medium: 22, Hard: 1)
 | 27 | [Remove Element](27-remove-element/) | Easy | 2026-12-15 |
 | 1672 | [Richest Customer Wealth](1672-richest-customer-wealth/) | Easy | 2026-12-15 |
 | 189 | [Rotate Array](189-rotate-array/) | Medium | 2026-12-15 |
+| 48 | [Rotate Image](48-rotate-image/) | Medium | 2026-12-15 |
 | 1480 | [Running Sum of 1d Array](1480-running-sum-of-1d-array/) | Easy | 2026-12-15 |
 | 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array/) | Medium | 2026-12-15 |
 | 35 | [Search Insert Position](35-search-insert-position/) | Easy | 2026-12-15 |
@@ -53,5 +54,4 @@ Solved: 49 (Easy: 26, Medium: 22, Hard: 1)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-15 |
 | 167 | [Two Sum II - Input Array Is Sorted](167-two-sum-ii-input-array-is-sorted/) | Medium | 2026-12-15 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-12-15 |
-| 48 | [Rotate Image](48-rotate-image/) | Medium | 2026-12-15 |
 <!-- LEETHUB:TABLE:END -->
