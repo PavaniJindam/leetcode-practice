@@ -44,6 +44,7 @@ Solved: 50 (Easy: 26, Medium: 23, Hard: 1)
 | 1480 | [Running Sum of 1d Array](1480-running-sum-of-1d-array/) | Easy | 2026-12-16 |
 | 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array/) | Medium | 2026-12-16 |
 | 35 | [Search Insert Position](35-search-insert-position/) | Easy | 2026-12-16 |
+| 73 | [Set Matrix Zeroes](73-set-matrix-zeroes/) | Medium | 2026-12-16 |
 | 75 | [Sort Colors](75-sort-colors/) | Medium | 2026-12-16 |
 | 54 | [Spiral Matrix](54-spiral-matrix/) | Medium | 2026-12-16 |
 | 59 | [Spiral Matrix II](59-spiral-matrix-ii/) | Medium | 2026-12-16 |
@@ -54,5 +55,4 @@ Solved: 50 (Easy: 26, Medium: 23, Hard: 1)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-16 |
 | 167 | [Two Sum II - Input Array Is Sorted](167-two-sum-ii-input-array-is-sorted/) | Medium | 2026-12-16 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-12-16 |
-| 73 | [Set Matrix Zeroes](73-set-matrix-zeroes/) | Medium | 2026-12-16 |
 <!-- LEETHUB:TABLE:END -->
