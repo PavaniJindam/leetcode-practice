@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 53 (Easy: 27, Medium: 25, Hard: 1)
+Solved: 54 (Easy: 28, Medium: 25, Hard: 1)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -13,6 +13,7 @@ Solved: 53 (Easy: 27, Medium: 25, Hard: 1)
 | 175 | [Combine Two Tables](175-combine-two-tables/) | Easy | 2026-12-18 |
 | 1929 | [Concatenation of Array](1929-concatenation-of-array/) | Easy | 2026-12-18 |
 | 217 | [Contains Duplicate](217-contains-duplicate/) | Easy | 2026-12-18 |
+| 182 | [Duplicate Emails](182-duplicate-emails/) | Easy | 2026-12-18 |
 | 577 | [Employee Bonus](577-employee-bonus/) | Easy | 2026-12-18 |
 | 34 | [Find First and Last Position of Element in Sorted Array](34-find-first-and-last-position-of-element-in-sorted-array/) | Medium | 2026-12-18 |
 | 153 | [Find Minimum in Rotated Sorted Array](153-find-minimum-in-rotated-sorted-array/) | Medium | 2026-12-18 |
@@ -57,5 +58,5 @@ Solved: 53 (Easy: 27, Medium: 25, Hard: 1)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-18 |
 | 167 | [Two Sum II - Input Array Is Sorted](167-two-sum-ii-input-array-is-sorted/) | Medium | 2026-12-18 |
 | 242 | [Valid Anagram](242-valid-anagram/) | Easy | 2026-12-18 |
-| 182 | [Duplicate Emails](182-duplicate-emails/) | Easy | 2026-12-18 |
+| 196 | [Delete Duplicate Emails](196-delete-duplicate-emails/) | Easy | 2026-12-18 |
 <!-- LEETHUB:TABLE:END -->
