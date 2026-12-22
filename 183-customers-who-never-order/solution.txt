@@ -1,4 +1,4 @@
-// 507 ms | 0B
+// 568 ms | 0B
 # Write your MySQL query statement below
 
 SELECT c.name AS Customers
