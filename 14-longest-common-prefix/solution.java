@@ -1,4 +1,4 @@
-// 1 ms | 42.5 MB
+// 1 ms | 42.7 MB
 class Solution {
     public String longestCommonPrefix(String[] strs) {
 
